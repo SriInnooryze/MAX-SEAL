@@ -219,8 +219,8 @@
 /* Document preview drawer (shared) */
 .drawer-scrim { position: fixed; inset: 0; background: rgba(12,15,17,0.5); opacity: 0; visibility: hidden; transition: opacity 260ms ease, visibility 260ms; z-index: 200; }
 .drawer-scrim.open { opacity: 1; visibility: visible; }
-.drawer { position: fixed; top: 0; right: 0; bottom: 0; width: min(480px, 92vw); background: var(--paper-0); box-shadow: var(--shadow-xl); transform: translateX(100%); transition: transform 360ms var(--ease-out, cubic-bezier(.16,1,.3,1)); z-index: 201; display: flex; flex-direction: column; }
-.drawer.open { transform: none; }
+.drawer { position: fixed; top: 0; right: 0; bottom: 0; width: min(480px, 92vw); background: var(--paper-0); transform: translateX(100%); transition: transform 360ms var(--ease-out, cubic-bezier(.16,1,.3,1)); z-index: 201; display: flex; flex-direction: column; }
+.drawer.open { transform: none; box-shadow: var(--shadow-xl); }
 .drawer__head { display: flex; align-items: center; justify-content: space-between; padding: 1.3rem 1.6rem; border-bottom: 1px solid var(--color-border); }
 .drawer__head .lbl { font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--steel-400); }
 .drawer__close { width: 38px; height: 38px; display: grid; place-items: center; border: 1px solid var(--steel-200); background: var(--paper-0); cursor: pointer; border-radius: var(--radius-sm); }
@@ -323,6 +323,8 @@
 .pstage2__specs { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--color-divider); border: 1px solid var(--color-divider); margin: 1.3rem 0; }
 .pstage2__specs > div { background: var(--paper-0); padding: 0.7rem 0.95rem; }
 .pstage2__specs dt { font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--steel-400); }
+/* pre-line: a line break in the Excel cell shows as a new line */
+.pstage2__specs dd, .ms-spec td { white-space: pre-line; }
 .pstage2__specs dd { margin: 4px 0 0; font-family: var(--font-mono); font-size: 0.88rem; color: var(--graphite-900); }
 .pstage2__docs { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.2rem; }
 .pstage2__actions { margin-top: auto; display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; }
