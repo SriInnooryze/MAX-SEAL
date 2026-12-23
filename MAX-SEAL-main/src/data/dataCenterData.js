@@ -102,7 +102,7 @@ export const DC_SIZES = [
   { id: 's12', label: 'Up to 12"', max: 12 },
   { id: 's24', label: '14"–24"', max: 24 },
   { id: 's48', label: '28"–48"', max: 48 },
-  { id: 's96', label: 'Over 48"', max: 96 },
+  { id: 's96', label: 'Over 48"', max: 88 },
 ];
 export const DC_OPERATION = [
   { id: 'manual', label: 'Manual (lever or gear)' },
@@ -129,7 +129,7 @@ export const DC_FAQ = [
   },
   {
     q: 'Which valve sizes can Max-Seal supply for data center cooling?',
-    a: 'Max-Seal butterfly valves cover small branch lines from 1½" (ISO Series) up to large water mains of 96" (MSI AWWA C504 Series, Class 150). Our engineers can confirm the right series for each line size and pressure.',
+    a: 'Max-Seal butterfly valves cover small branch lines from 1½" (ISO Series) up to 88" (DN2200, Series 52DF), with the MSI AWWA C504 Series covering water mains from 3" to 72". Our engineers can confirm the right series for each line size and pressure.',
   },
   {
     q: 'Can the valves be automated and connected to a building management system?',

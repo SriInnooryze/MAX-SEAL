@@ -19,7 +19,7 @@ export function dataCentersSeo({ faq = [], products = [] } = {}) {
   const abs = (p) => (p && p.startsWith('http') ? p : SITE_URL + encodeURI(p || ''));
   const image = abs('/assets/maxseal/industries/data-centers.png');
   const title = 'Data Center Cooling Valves | Chilled Water Butterfly Valves | Max-Seal';
-  const description = 'Butterfly valves for data center cooling: chiller isolation, chilled & condenser water, CRAH and CDU liquid cooling. 1½"–96", manual or automated for BMS. Explore the interactive cooling loop.';
+  const description = 'Butterfly valves for data center cooling: chiller isolation, chilled & condenser water, CRAH and CDU liquid cooling. 1½"–88", manual or automated for BMS. Explore the interactive cooling loop.';
   const jsonLd = [
     {
       '@context': 'https://schema.org',
